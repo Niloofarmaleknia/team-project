@@ -1,5 +1,6 @@
 Team Project
 Version 1.0
 Feature A implemented
-Feature B implemented
+Feature B implemente
 Hotfix: version 1.1
+Feature C - added for rebase practice
